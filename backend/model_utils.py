@@ -13,7 +13,8 @@ import numpy as np
 import pandas as pd
 from sentence_transformers import SentenceTransformer
 
-
+import os
+os.environ["TOKENIZERS_PARALLELISM"] = "false"
 BASE_DIR = Path(__file__).resolve().parent
 MODEL_DIR = BASE_DIR / "models_v2"
 NOT_MENTIONED = "No reliable related guidance found"
