@@ -1,0 +1,12 @@
+streamlit
+fastapi
+uvicorn
+sentence-transformers
+faiss-cpu
+pandas
+numpy
+scikit-learn
+torch
+pydantic
+requests
+python-multipart
