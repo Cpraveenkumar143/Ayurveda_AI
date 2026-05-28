@@ -18,7 +18,7 @@ BASE_DIR = Path(__file__).resolve().parent
 MODEL_DIR = BASE_DIR / "models_v2"
 NOT_MENTIONED = "No reliable related guidance found"
 
-MODEL_NAME = "sentence-transformers/all-MiniLM-L6-v2"
+MODEL_NAME = "sentence-transformers/all-MiniLM-L3-v2"
 TOP_K_RETRIEVAL = 25
 TOP_K_RESULTS = 5
 MIN_FALLBACK_SIMILARITY = 0.24
