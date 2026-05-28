@@ -1,3 +1,11 @@
 __pycache__/
 *.py[cod]
 *.pyc.*
+
+.venv/
+__pycache__/
+
+backend/models/full_data.pkl
+data/charaka_phase3_working.csv
+backend/models_v2/final_ayurveda_verses.csv
+backend/models_v2/final_ayurveda_clinical_chunks.csv
