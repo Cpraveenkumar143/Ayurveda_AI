@@ -409,34 +409,70 @@ Implemented:
 * Fallback Score Cache
 
 ---
-
-# 📷 Screenshots
-
-## Home Page
-
-![Home Page](screenshots/home.png)
-
-## Analyze Symptoms
-
-![Analyze Symptoms](screenshots/analyze.png)
-
-## Dosha Analytics
-
-![Dosha Analytics](screenshots/dosha.png)
-
-## Evaluation Dashboard
-
-![Evaluation Dashboard](screenshots/evaluation.png)
-
-## System Architecture
-
-![System Architecture](screenshots/architecture.png)
-
-## Data Pipeline
-
-![Data Pipeline](screenshots/datapipeline.png)
+# 📸 Project Screenshots
 
 ---
+
+# 🏠 Home Page
+
+<div align="center">
+<img src="screenshots/home.png" width="95%">
+</div>
+
+The landing page provides an overview of AyurvedaAI, project vision, retrieval workflow, system statistics, and quick navigation to all major modules.
+
+---
+
+# 🔍 Analyze Symptoms
+
+<div align="center">
+<img src="screenshots/analyze.png" width="95%">
+</div>
+
+The Analyze Symptoms page accepts natural-language symptom descriptions and performs semantic retrieval over the Charaka Samhita knowledge base to identify the most relevant clinical evidence.
+
+---
+
+# ⚕️ Dosha Analytics Dashboard
+
+<div align="center">
+<img src="screenshots/dosha.png" width="95%">
+</div>
+
+Displays Vata, Pitta, and Kapha distribution percentages, dominant dosha prediction, imbalance patterns, and aggregated evidence-based dosha interpretation.
+
+---
+
+# 📊 Evaluation Dashboard
+
+<div align="center">
+<img src="screenshots/evaluation.png" width="95%">
+</div>
+
+Provides performance benchmarks, retrieval latency measurements, confidence analytics, system statistics, and model evaluation metrics.
+
+---
+
+# 🏗️ System Architecture
+
+<div align="center">
+<img src="screenshots/architecture.png" width="95%">
+</div>
+
+Illustrates the complete end-to-end architecture including the Streamlit frontend, FastAPI backend, embedding model, FAISS retrieval engine, reranking layer, disease aggregation engine, and explainable response generation.
+
+---
+
+# 🔄 Data Pipeline
+
+<div align="center">
+<img src="screenshots/datapipeline.png" width="95%">
+</div>
+
+Shows how raw Charaka Samhita knowledge is transformed into structured clinical chunks, enriched with metadata, converted into embeddings, indexed using FAISS, and utilized during semantic retrieval.
+
+---
+
 
 # 🚀 Local Installation
 
