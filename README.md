@@ -414,33 +414,27 @@ Implemented:
 
 ## Home Page
 
-```markdown
-![Home](screenshots/home.png)
-```
+![Home Page](screenshots/home.png)
 
 ## Analyze Symptoms
 
-```markdown
-![Analyze](screenshots/analyze.png)
-```
+![Analyze Symptoms](screenshots/analyze.png)
 
 ## Dosha Analytics
 
-```markdown
-![Dosha](screenshots/dosha.png)
-```
+![Dosha Analytics](screenshots/dosha.png)
 
 ## Evaluation Dashboard
 
-```markdown
-![Evaluation](screenshots/evaluation.png)
-```
+![Evaluation Dashboard](screenshots/evaluation.png)
 
 ## System Architecture
 
-```markdown
-![Architecture](screenshots/architecture.png)
-```
+![System Architecture](screenshots/architecture.png)
+
+## Data Pipeline
+
+![Data Pipeline](screenshots/datapipeline.png)
 
 ---
 
